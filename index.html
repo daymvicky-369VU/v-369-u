@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="V 369 U — learn physics, mathematics, space science and explore the 369 investigation.">
+<title>V 369 U | Explore Beyond Limits</title>
+<style>
+:root{--bg:#08111f;--panel:#101e33;--text:#edf4ff;--muted:#a8bad2;--cyan:#68e1f5;--line:#263c58;--accent:#a78bfa}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#1b3155 0,transparent 34%),var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:var(--cyan)}.wrap{width:min(1100px,92%);margin:auto}header{position:sticky;top:0;background:#08111feF;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:5}
+nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 0}.brand{font-weight:900;letter-spacing:2px;font-size:1.25rem;color:white;text-decoration:none}.links{display:flex;gap:17px;flex-wrap:wrap}.links a{text-decoration:none;color:var(--muted);font-size:.92rem}
+.hero{padding:76px 0 56px}.eyebrow{color:var(--cyan);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.78rem}.hero h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1.02;margin:12px 0}.hero p{max-width:680px;color:var(--muted);font-size:1.12rem}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.btn{display:inline-block;padding:11px 17px;border-radius:12px;background:var(--cyan);color:#06111e;font-weight:800;text-decoration:none;border:0;cursor:pointer}.btn.alt{background:transparent;color:var(--text);border:1px solid var(--line)}
+section{padding:40px 0;scroll-margin-top:75px}.section-head{margin-bottom:22px}.section-head h2{font-size:2rem;margin:0}.section-head p{color:var(--muted);margin:5px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.card{background:linear-gradient(145deg,#12233c,#0d192b);border:1px solid var(--line);border-radius:18px;padding:20px}.card h3{margin:4px 0 8px}.card p{color:var(--muted);margin:0}.symbol{font-size:1.8rem}.formula{font-family:ui-monospace,monospace;background:#07101c;border:1px solid var(--line);padding:14px;border-radius:12px;overflow-wrap:anywhere;color:#b9f3ff}
+input{width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:#07101c;color:white;margin:5px 0 12px}label{color:var(--muted)}.result{color:var(--cyan);font-weight:800;min-height:28px}.notice{border-left:4px solid var(--accent);padding:12px 16px;background:#171b35;border-radius:8px;color:#d9d8ff}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);margin-top:30px}
+@media(max-width:650px){nav{align-items:flex-start;flex-direction:column}.links{gap:12px}.hero{padding-top:48px}}
+</style></head><body>
+<header><div class="wrap"><nav><a class="brand" href="#">V 369 U</a><div class="links"><a href="#learn">Learn</a><a href="#math">Mathematics</a><a href="#tools">Calculators</a><a href="#space">Space</a><a href="#369">369 Research</a></div></nav></div></header>
+<main class="wrap">
+<section class="hero"><div class="eyebrow">Physics · Mathematics · Space · Discovery</div><h1>Explore<br><span style="color:var(--cyan)">Beyond Limits.</span></h1><p>A learning space for curious minds. Explore the laws of physics, understand the mathematics behind them, try simple calculators and follow the V 369 U investigation.</p><div class="actions"><a class="btn" href="#learn">Start learning</a><a class="btn alt" href="#369">Explore 369 research</a></div></section>
+<section id="learn"><div class="section-head"><h2>Learn physics</h2><p>Start with the foundations and build toward modern physics.</p></div><div class="grid">
+<div class="card"><div class="symbol">⚙️</div><h3>Classical mechanics</h3><p>Motion, force, Newton's laws, momentum, work and energy.</p></div>
+<div class="card"><div class="symbol">🚀</div><h3>Special relativity</h3><p>Space and time, the speed of light, time dilation and E = mc².</p></div>
+<div class="card"><div class="symbol">🌌</div><h3>Quantum physics</h3><p>Wave functions, uncertainty, quantization and quantum states.</p></div>
+<div class="card"><div class="symbol">🪐</div><h3>Thermodynamics</h3><p>Heat, temperature, entropy and energy transfer.</p></div></div></section>
+<section id="math"><div class="section-head"><h2>Mathematics & formula library</h2><p>A few foundational equations to begin with.</p></div><div class="grid">
+<div class="card"><h3>Newton's second law</h3><div class="formula">F = ma</div><p>Net force equals mass multiplied by acceleration.</p></div>
+<div class="card"><h3>Kinetic energy</h3><div class="formula">KE = ½mv²</div><p>Energy of motion.</p></div>
+<div class="card"><h3>Einstein's mass-energy relation</h3><div class="formula">E = mc²</div><p>Rest energy is mass multiplied by the speed of light squared.</p></div>
+<div class="card"><h3>Universal gravitation</h3><div class="formula">F = Gm₁m₂/r²</div><p>Magnitude of gravitational attraction between two point masses.</p></div></div></section>
+<section id="tools"><div class="section-head"><h2>Interactive calculators</h2><p>Enter values and try the formulas. Use SI units.</p></div><div class="grid">
+<div class="card"><h3>Force calculator</h3><label for="mass">Mass (kg)</label><input id="mass" type="number" min="0" step="any" value="2"><label for="acc">Acceleration (m/s²)</label><input id="acc" type="number" step="any" value="3"><button class="btn" onclick="forceCalc()">Calculate force</button><p class="result" id="forceResult"></p></div>
+<div class="card"><h3>Kinetic energy calculator</h3><label for="kmass">Mass (kg)</label><input id="kmass" type="number" min="0" step="any" value="2"><label for="vel">Velocity (m/s)</label><input id="vel" type="number" step="any" value="5"><button class="btn" onclick="energyCalc()">Calculate energy</button><p class="result" id="energyResult"></p></div>
+</div></section>
+<section id="space"><div class="section-head"><h2>Space & the universe</h2><p>Big questions, explained step by step.</p></div><div class="grid">
+<div class="card"><div class="symbol">🕳️</div><h3>Black holes</h3><p>Learn about event horizons, gravity and how black holes are studied.</p></div>
+<div class="card"><div class="symbol">✨</div><h3>Stars & galaxies</h3><p>Explore stellar life cycles, nebulae and large-scale cosmic structures.</p></div>
+<div class="card"><div class="symbol">🔭</div><h3>Cosmology</h3><p>Study the expanding universe, cosmic microwave background and dark energy.</p></div></div></section>
+<section id="369"><div class="section-head"><h2>The 369 investigation</h2><p>A dedicated mathematical exploration within V 369 U.</p></div><div class="card">
+<h3>What have we investigated?</h3><p>We explored how 369 can be used as a scaling factor in geometry, relativity-inspired sequences, inverse-square relationships and examples across physics.</p><div class="formula">vₙ = c(1 − 369⁻ⁿ)</div><p>For positive integer n, this sequence approaches the speed of light c from below. The same construction works with many other scale factors, so it does not prove that 369 is a fundamental constant.</p>
+<div class="notice"><b>Scientific honesty:</b> The 369 hypothesis remains unproven. Mathematical patterns and numerical coincidences are not, by themselves, evidence of a physical law.</div>
+<div class="actions"><a class="btn" href="assets/v369u-369-investigation-report.pdf" target="_blank" rel="noopener">Read / download the research PDF</a></div></div></section>
+<section><div class="section-head"><h2>About V 369 U</h2></div><div class="card"><p>V 369 U is an independent educational project for learning physics and mathematics and exploring questions about our universe. Content will grow over time. Scientific claims are presented with their assumptions and limitations.</p></div></section>
+</main><footer><div class="wrap">© V 369 U · Learn carefully. Question boldly. Test ideas honestly.</div></footer>
+<script>
+function num(id){return Number(document.getElementById(id).value)}
+function forceCalc(){let m=num('mass'),a=num('acc');document.getElementById('forceResult').textContent=(Number.isFinite(m*a)?'Force = '+(m*a)+' N':'Enter valid numbers.')}
+function energyCalc(){let m=num('kmass'),v=num('vel');document.getElementById('energyResult').textContent=(Number.isFinite(.5*m*v*v)?'Kinetic energy = '+(.5*m*v*v)+' J':'Enter valid numbers.')}
+</script></body></html>
